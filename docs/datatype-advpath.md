@@ -10,101 +10,93 @@ Displays that status of various settings in MQ2AdvPath
 
 ## Members
 <!--dt-members-start-->
-### {{ renderMember(type='bool', name='Active') }}
+/// member | bool Active
+Plugin Loaded and ready
+///
 
-:   Plugin Loaded and ready
+/// member | string CheckPoint
+Checkpoint name
+///
 
-### {{ renderMember(type='string', name='CheckPoint') }}
+/// member | int CustomPaths
+Gives a count filtered by CustomSearch
+///
 
-:   Checkpoint name
+/// member | string CustomSearch
+contains value used for filtering CustomPaths and /play listcustom
+///
 
-### {{ renderMember(type='int', name='CustomPaths') }}
+/// member | string Direction
+N/R, Normal or Reverse
+///
 
-:   Gives a count filtered by CustomSearch
+/// member | string Flag#
+Can access flags 1 through 9
+///
 
-### {{ renderMember(type='string', name='CustomSearch') }}
+/// member | bool Fleeing
+///
 
-:   contains value used for filtering CustomPaths and /play listcustom
+/// member | bool Following
+Following spawn
+///
 
-### {{ renderMember(type='string', name='Direction') }}
+/// member | int Idle
+Idle time when following and not moving
+///
 
-:   N/R, Normal or Reverse
+/// member | float Length
+Estimated length off the follow path
+///
 
-### {{ renderMember(type='string', name='Flag#') }}
+/// member | spawn Monitor
+spawn you are following
+///
 
-:   Can access flags 1 through 9
+/// member | int NextWaypoint
+Number of NextWayPoint
+///
 
-### {{ renderMember(type='bool', name='Fleeing') }}
+/// member | string Path
+Returns closest path
+///
 
-:   
+/// member | bool Paused
+///
 
-### {{ renderMember(type='bool', name='Following') }}
+/// member | bool Playing
+///
 
-:   Following spawn
+/// member | bool Pulling
+///
 
-### {{ renderMember(type='int', name='Idle') }}
+/// member | bool Recording
+///
 
-:   Idle time when following and not moving
+/// member | int State
+FollowState, 0 = off, 1 = Following, 2 = Playing, 3 = Recording
+///
 
-### {{ renderMember(type='float', name='Length') }}
+/// member | int Status
+Status 0 = off , 1 = on , 2 = paused
+///
 
-:   Estimated length off the follow path
+/// member | bool WaitingWarp
+///
 
-### {{ renderMember(type='spawn', name='Monitor') }}
+/// member | int Waypoints
+Total Number of Waypoints
+///
 
-:   spawn you are following
+/// member | string X[name/#]
+Checkpoint name or Waypoint number, returns LOC or checkpoint name
+///
 
-### {{ renderMember(type='int', name='NextWaypoint') }}
+/// member | string Y[name/#]
+///
 
-:   Number of NextWayPoint
-
-### {{ renderMember(type='string', name='Path') }}
-
-:   Returns closest path
-
-### {{ renderMember(type='bool', name='Paused') }}
-
-:   
-
-### {{ renderMember(type='bool', name='Playing') }}
-
-:   
-
-### {{ renderMember(type='bool', name='Pulling') }}
-
-:   
-
-### {{ renderMember(type='bool', name='Recording') }}
-
-:   
-
-### {{ renderMember(type='int', name='State') }}
-
-:   FollowState, 0 = off, 1 = Following, 2 = Playing, 3 = Recording
-
-### {{ renderMember(type='int', name='Status') }}
-
-:   Status 0 = off , 1 = on , 2 = paused
-
-### {{ renderMember(type='bool', name='WaitingWarp') }}
-
-:   
-
-### {{ renderMember(type='int', name='Waypoints') }}
-
-:   Total Number of Waypoints
-
-### {{ renderMember(type='string', name='X[name/#]') }}
-
-:   Checkpoint name or Waypoint number, returns LOC or checkpoint name
-
-### {{ renderMember(type='string', name='Y[name/#]') }}
-
-:   
-
-### {{ renderMember(type='string', name='Z[name/#]') }}
-
-:   
+/// member | string Z[name/#]
+///
 
 <!--dt-members-end-->
 
